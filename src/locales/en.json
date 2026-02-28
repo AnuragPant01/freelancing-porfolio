@@ -1,0 +1,94 @@
+{
+  "header": {
+    "projects": "Projects",
+    "hireMe": "Hire Me",
+    "game": "Game"
+  },
+  "hero": {
+    "badge": "Available for Freelance",
+    "greeting": "Hey There,",
+    "name": "I'm Anurag",
+    "role": "Full Stack Developer",
+    "description": "5+ years building scalable SaaS platforms, real-time applications, and AI-powered systems that drive business growth.",
+    "viewProjects": "View Projects",
+    "letsTalk": "Let's Talk"
+  },
+  "stats": {
+    "yearsExperience": "Years Experience"
+  },
+  "about": {
+    "title": "What Do I Help?",
+    "description": "I build secure, scalable web applications with AWS infrastructure and modern frameworks. Strong expertise in performance optimization, real-time systems, and AI integrations.",
+    "performanceTitle": "Performance-First",
+    "performanceDesc": "Optimized applications with 50% faster load times",
+    "secureTitle": "Secure & Scalable",
+    "secureDesc": "Enterprise-grade security and AWS scalability",
+    "aiTitle": "AI Integration",
+    "aiDesc": "Cutting-edge AI features with OpenAI & Vector DBs"
+  },
+  "techStack": {
+    "title": "Tech Stack"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Building solutions that make a difference",
+    "impact": "Impact",
+    "list": [
+      {
+        "title": "AI Assessment & Proctoring Platform",
+        "description": "Built a secure assessment portal with real-time proctoring using WebSockets and face detection.",
+        "impact": ["Reduced cheating by 85%", "Improved API performance by 30%", "AWS auto-scaling backend"]
+      },
+      {
+        "title": "Large Scale Angular Migration",
+        "description": "Migrated legacy AngularJS application to Angular 16 with modern architecture.",
+        "impact": ["Reduced bundle size by 50%", "Improved maintainability", "Implemented lazy loading"]
+      },
+      {
+        "title": "AI Labs Portal",
+        "description": "Built AI-powered portal integrating OpenAI embeddings and ChromaDB for semantic search.",
+        "impact": ["Semantic search integration", "AI-powered learning modules", "Vector database optimization"]
+      },
+      {
+        "title": "Electron Desktop Application",
+        "description": "Built cross-platform desktop app with offline caching and encrypted storage.",
+        "impact": ["Improved reliability by 60%", "Offline-first architecture", "Encrypted local storage"]
+      },
+      {
+        "title": "Bus Ticket Booking System",
+        "description": "Full-stack online booking system with seat selection and payment gateway integration.",
+        "impact": ["Real-time seat selection", "Payment gateway integration", "Admin dashboard"]
+      },
+      {
+        "title": "Local Business Website Template",
+        "description": "SEO-optimized responsive website template for local businesses with admin CMS.",
+        "impact": ["WhatsApp integration", "Performance optimized", "Mobile-first design"]
+      },
+      {
+        "title": "E-Commerce Platform",
+        "description": "Complete e-commerce solution with product management, cart system, and order processing.",
+        "impact": ["Product listing & cart", "Order management", "Admin panel"]
+      },
+      {
+        "title": "GraymanTech Website",
+        "description": "Company website as Founder & Lead Developer with full UI/UX design and deployment.",
+        "impact": ["UI/UX design", "Frontend architecture", "Performance optimization"]
+      }
+    ]
+  },
+  "services": {
+    "title": "Services I Offer"
+  },
+  "contact": {
+    "title": "Let's Build Something",
+    "titleHighlight": "Amazing Together",
+    "description": "Have a project in mind? Let's discuss how we can create scalable solutions for your business.",
+    "sayHi": "Start by Saying Hi"
+  },
+  "footer": {
+    "copyright": "© 2026 Anurag Pant. All rights reserved. Built with passion and code."
+  },
+  "game": {
+    "playHint": "Play game"
+  }
+}

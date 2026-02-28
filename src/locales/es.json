@@ -1,0 +1,62 @@
+{
+  "header": {
+    "projects": "Proyectos",
+    "hireMe": "Contrátame",
+    "game": "Juego"
+  },
+  "hero": {
+    "badge": "Disponible para freelance",
+    "greeting": "Hola,",
+    "name": "Soy Anurag",
+    "role": "Desarrollador Full Stack",
+    "description": "Más de 5 años construyendo plataformas SaaS escalables, aplicaciones en tiempo real y sistemas con IA que impulsan el crecimiento empresarial.",
+    "viewProjects": "Ver proyectos",
+    "letsTalk": "Hablemos"
+  },
+  "stats": {
+    "yearsExperience": "Años de experiencia"
+  },
+  "about": {
+    "title": "¿En qué puedo ayudarte?",
+    "description": "Construyo aplicaciones web seguras y escalables con infraestructura AWS y frameworks modernos. Gran experiencia en optimización de rendimiento, sistemas en tiempo real e integraciones con IA.",
+    "performanceTitle": "Rendimiento primero",
+    "performanceDesc": "Aplicaciones optimizadas con un 50% más de velocidad de carga",
+    "secureTitle": "Seguro y escalable",
+    "secureDesc": "Seguridad de nivel empresarial y escalabilidad AWS",
+    "aiTitle": "Integración con IA",
+    "aiDesc": "Funciones de IA vanguardistas con OpenAI y bases de datos vectoriales"
+  },
+  "techStack": {
+    "title": "Stack tecnológico"
+  },
+  "projects": {
+    "title": "Proyectos destacados",
+    "subtitle": "Construyendo soluciones que marcan la diferencia",
+    "impact": "Impacto",
+    "list": [
+      { "title": "Plataforma de evaluación y vigilancia con IA", "description": "Portal de evaluación seguro con vigilancia en tiempo real mediante WebSockets y detección facial.", "impact": ["Reducción del fraude en un 85%", "Mejora del rendimiento API en un 30%", "Backend AWS con autoescalado"] },
+      { "title": "Migración Angular a gran escala", "description": "Migración de aplicación AngularJS heredada a Angular 16 con arquitectura moderna.", "impact": ["Reducción del tamaño del bundle en un 50%", "Mejor mantenibilidad", "Carga diferida implementada"] },
+      { "title": "Portal AI Labs", "description": "Portal con IA integrando embeddings de OpenAI y ChromaDB para búsqueda semántica.", "impact": ["Integración de búsqueda semántica", "Módulos de aprendizaje con IA", "Optimización de base de datos vectorial"] },
+      { "title": "Aplicación de escritorio Electron", "description": "Aplicación de escritorio multiplataforma con caché offline y almacenamiento cifrado.", "impact": ["Fiabilidad mejorada en un 60%", "Arquitectura offline-first", "Almacenamiento local cifrado"] },
+      { "title": "Sistema de reserva de billetes de autobús", "description": "Sistema de reserva online full-stack con selección de asientos e integración de pasarela de pago.", "impact": ["Selección de asientos en tiempo real", "Integración de pasarela de pago", "Panel de administración"] },
+      { "title": "Plantilla web para negocios locales", "description": "Plantilla web responsive optimizada para SEO para negocios locales con CMS de administración.", "impact": ["Integración WhatsApp", "Rendimiento optimizado", "Diseño mobile-first"] },
+      { "title": "Plataforma de comercio electrónico", "description": "Solución e-commerce completa con gestión de productos, carrito y procesamiento de pedidos.", "impact": ["Listado de productos y carrito", "Gestión de pedidos", "Panel de administración"] },
+      { "title": "Sitio web GraymanTech", "description": "Sitio web corporativo como Fundador y Desarrollador Principal con diseño UI/UX completo y despliegue.", "impact": ["Diseño UI/UX", "Arquitectura frontend", "Optimización de rendimiento"] }
+    ]
+  },
+  "services": {
+    "title": "Servicios que ofrezco"
+  },
+  "contact": {
+    "title": "Construyamos algo",
+    "titleHighlight": "increíble juntos",
+    "description": "¿Tienes un proyecto en mente? Hablemos de cómo podemos crear soluciones escalables para tu negocio.",
+    "sayHi": "Empieza diciendo hola"
+  },
+  "footer": {
+    "copyright": "© 2026 Anurag Pant. Todos los derechos reservados. Hecho con pasión y código."
+  },
+  "game": {
+    "playHint": "Jugar"
+  }
+}
